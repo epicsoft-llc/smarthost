@@ -28,12 +28,12 @@ contained versions are listed in the [changelog](https://gitlab.com/epicsoft-net
 
 | Tag | Content |
 |---|---|
-| `1.0.1` | exactly this build - **use this in production** |
+| `1.0.2` | exactly this build - **use this in production** |
 | `1.0`, `1` | newest release of that line |
 | `latest` | the `master` branch, rebuilt weekly on `alpine:latest`, also moved by every release |
 | `develop` | current state of the `develop` branch, GitLab registry only, not for production |
 
-`1.0.1` contains Postfix `3.11.7`, OpenSSL `3.5.9` and Alpine `3.24.3`.
+`1.0.2` contains Postfix `3.11.8`, OpenSSL `3.5.10` and Alpine `3.25.0`.
 
 ## Environment variables
 
