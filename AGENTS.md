@@ -130,6 +130,7 @@ top of `CHANGELOG.md`.
 | `release` | tag `X.Y.Z` | fails unless `CHANGELOG.md` has `## [X.Y.Z] - <date>`; same build, pushes `X.Y.Z`, `X.Y`, `X` and `latest` to both registries |
 | `uploadReadme` | branch `master` | README as Docker Hub description, at most 25,000 bytes |
 | `github-release` | tag `X.Y.Z`, after `release` | waits for the tag on GitHub, creates the release from the `CHANGELOG.md` entry |
+| `DEP:image`, `SEC:image` | default branch | warn about updates and known vulnerabilities in the published images, see [image-check](https://gitlab.com/epicsoft-networks/ci/-/blob/main/image-check/README.md) |
 
 Every platform is built on its own, loaded and smoke-tested **before** the multi-platform
 push, which reuses those layers from the build cache — a broken image never reaches a
