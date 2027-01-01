@@ -14,6 +14,16 @@ the versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html
 `latest` and creates the GitHub release from the entry below. Each release entry names the contained versions:
 Postfix, OpenSSL and Alpine. The weekly `latest` builds are not listed here.
 
+## [1.0.4] - 2027-01-01
+
+### Contents
+
+- Postfix `3.11.8`, OpenSSL `3.5.10`, Alpine `3.25.1`
+
+### Security
+
+- musl `1.2.6-r9`: OVE-20261229-0001 and the rest of the fix for CVE-2026-107891
+
 ## [1.0.3] - 2026-12-25
 
 ### Contents
